@@ -1,0 +1,72 @@
+body{
+    background-color: #121212;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+.page-content{
+    min-height: 100vh;
+}
+*{
+    box-sizing: border-box;
+}
+section#play h1{
+    margin: 0;
+    text-transform: uppercase;
+}
+section#play .flex-box{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+section#play .card_box{
+    text-align: center;
+    width: fit-content;
+    color: #fff;
+    box-shadow: 5px 5px 10px #343434;
+}
+section#play .card_box img{
+    height: 300px;
+    width: 250px;
+    object-fit: cover;
+}
+section#play .card_box .caption{
+    padding: 15px;
+    line-height: 10px;
+}
+section#play .card_box .caption h4{
+    font-size: 25px;
+    margin: 10px 0;
+}
+section#play .card_box .caption p{
+    font-size: 18px;
+    margin: 10px 0;
+}
+section#play .card_box .caption button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #ff3c00;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+}
+section#play .card_box .caption button:hover{
+    background-color: #e63600;
+}
+.nav-link:hover{
+    color: #E50914;
+}
+.my-cutom-input:focus{
+    background-color: #e0f0ff;
+    outline: none;
+    box-shadow: 0 0 5px #66afe9;
+}
+.text-justify{
+    text-align: justify;
+}
+.my-image{
+    width: 100%;
+    height: 100vh;
+}
